@@ -1,0 +1,8 @@
+<suite name="Web Suite">
+    <parameter name="browser" value="chrome"/>
+    <test name="Login Test">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+</suite>
